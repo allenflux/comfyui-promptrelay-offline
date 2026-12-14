@@ -1,4 +1,4 @@
-# ComfyUI-PromptRelay · 接线图册
+# PromptRelay · 接线图册
 
 [返回节点索引](../README.md#catalog)
 
@@ -16,15 +16,7 @@
 
 工作流标识 `PromptRelayAdvancedOptions`　·　菜单 `conditioning/prompt_relay`
 
-```mermaid
-flowchart LR
-    N["Prompt Relay Advanced Options"]
-    A["video_strength · FLOAT<br/>video_window_scale · FLOAT<br/>audio_epsilon · FLOAT<br/>audio_strength · FLOAT<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["relay_options · RELAY_OPTIONS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Prompt Relay Advanced Options · 接线图](art/node-001.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -41,17 +33,7 @@ flowchart LR
 
 工作流标识 `PromptRelayEncode`　·　菜单 `conditioning/prompt_relay`
 
-```mermaid
-flowchart LR
-    N["Prompt Relay Encode"]
-    A["model · MODEL<br/>clip · CLIP<br/>latent · LATENT<br/>global_prompt · STRING<br/>另有 3 项"] -->|必填| N
-    B["relay_options · RELAY_OPTIONS"] -->|可选| N
-    N -->|输出| Z["model · MODEL<br/>positive · CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Prompt Relay Encode · 接线图](art/node-002.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -72,15 +54,7 @@ flowchart LR
 
 工作流标识 `PromptRelaySmartEncode`　·　菜单 `conditioning/prompt_relay`
 
-```mermaid
-flowchart LR
-    N["Prompt Relay Encode (Smart)"]
-    A["model · MODEL<br/>clip · CLIP<br/>latent · LATENT<br/>global_prompt · STRING<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>positive · CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Prompt Relay Encode (Smart) · 接线图](art/node-003.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -100,17 +74,7 @@ flowchart LR
 
 工作流标识 `PromptRelayEncodeTimeline`　·　菜单 `conditioning/prompt_relay`
 
-```mermaid
-flowchart LR
-    N["Prompt Relay Encode (Timeline)"]
-    A["model · MODEL<br/>clip · CLIP<br/>latent · LATENT<br/>global_prompt · STRING<br/>另有 5 项"] -->|必填| N
-    B["fps · FLOAT<br/>time_units · COMBO<br/>relay_options · RELAY_OPTIONS"] -->|可选| N
-    N -->|输出| Z["model · MODEL<br/>positive · CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Prompt Relay Encode (Timeline) · 接线图](art/node-004.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -135,17 +99,7 @@ flowchart LR
 
 工作流标识 `PromptRelaySmartEncodeTest`　·　菜单 `conditioning/prompt_relay`
 
-```mermaid
-flowchart LR
-    N["Prompt Relay Smart Encode Test"]
-    A["smart_prompt · STRING<br/>normalize_by_tokens · BOOLEAN"] -->|必填| N
-    B["clip · CLIP"] -->|可选| N
-    N -->|输出| Z["parsed_output · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Prompt Relay Smart Encode Test · 接线图](art/node-005.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
